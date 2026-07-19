@@ -1,0 +1,2 @@
+# AI-Powered-Intelligence-Email-Handling-and-Message-Response-Framework
+Developed an AI-powered email automation system that reads incoming emails, understands their context, and generates intelligent replies automatically. The system uses a Retrieval-Augmented Generation (RAG) pipeline with a local LLM to create relevant and secure responses, helping reduce manual effort and improve email management.
